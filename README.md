@@ -10,9 +10,9 @@ I build scrapers that keep running at scale and the batch and real-time pipeline
 
 ## Tech stack
 
-**Scraping:** Python · Scrapy · Playwright · curl_cffi · asyncio · proxy rotation  
-**Data:** SQL · Snowflake · dbt · Kafka · Spark Structured Streaming · ETL & streaming pipelines  
-**Cloud:** AWS (Lambda, serverless)
+**Scraping:** Python · Scrapy · Playwright · curl_cffi · asyncio · proxy rotation · CAPTCHA solving  
+**Data:** SQL · Snowflake · Databricks · dbt · Kafka · Spark Structured Streaming · ETL & streaming pipelines  
+**Cloud:** AWS · GCP
 
 ## Featured projects
 
