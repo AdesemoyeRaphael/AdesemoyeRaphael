@@ -19,7 +19,6 @@ I build scrapers that keep running at scale and the batch and real-time pipeline
 | Project | What it does | Stack |
 |---|---|---|
 | [Real-Time-Crypto-Trade-Pipeline](https://github.com/AdesemoyeRaphael/Real-Time-Crypto-Trade-Pipeline) | Always-on streaming pipeline that ingests live BTC/USDT trades from Binance and aggregates them in 30s windows. It loads into Snowflake with idempotent MERGE upserts | Python · Kafka · Spark Structured Streaming · Snowflake |
-| [Web_Scraping](https://github.com/AdesemoyeRaphael/Web_Scraping) | Pulls firm addresses, emails, phone numbers and partner details from the ACCA member directory | Python |
 | [aws-marketplace-deal-monitor](https://github.com/AdesemoyeRaphael/aws-marketplace-deal-monitor) | Serverless monitor that tracks new product deals on a marketplace site | Python · AWS Lambda |
 | [reputepost_marketplace_scraper](https://github.com/AdesemoyeRaphael/reputepost_marketplace_scraper) | Scrapes domain listings from a marketplace site into structured data | Python |
 | [alpha-vantage-pipeline](https://github.com/AdesemoyeRaphael/alpha-vantage-pipeline) | Stock data pipeline from the Alpha Vantage API into Snowflake, modelled with dbt | Python · Snowflake · dbt |
