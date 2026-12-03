@@ -11,7 +11,7 @@ I build scrapers that keep running at scale and the batch and real-time pipeline
 ## Tech stack
 
 **Scraping:** Python · Scrapy · Playwright · curl_cffi · asyncio · proxy rotation · CAPTCHA solving  
-**Data:** SQL · Snowflake · Databricks · dbt · Kafka · Spark Structured Streaming · ETL & streaming pipelines  
+**Data:** SQL · Snowflake · Databricks · dbt · Airflow · Kafka · Spark Structured Streaming · ETL & streaming pipelines  
 **Cloud:** AWS · GCP
 
 ## Featured projects
@@ -19,9 +19,9 @@ I build scrapers that keep running at scale and the batch and real-time pipeline
 | Project | What it does | Stack |
 |---|---|---|
 | [Real-Time-Crypto-Trade-Pipeline](https://github.com/AdesemoyeRaphael/Real-Time-Crypto-Trade-Pipeline) | Always-on streaming pipeline that ingests live BTC/USDT trades from Binance and aggregates them in 30s windows. It loads into Snowflake with idempotent MERGE upserts | Python · Kafka · Spark Structured Streaming · Snowflake |
-| [aws-marketplace-deal-monitor](https://github.com/AdesemoyeRaphael/aws-marketplace-deal-monitor) | Serverless monitor that tracks new product deals on a marketplace site | Python · AWS Lambda |
-| [reputepost_marketplace_scraper](https://github.com/AdesemoyeRaphael/reputepost_marketplace_scraper) | Scrapes domain listings from a marketplace site into structured data | Python |
-| [alpha-vantage-pipeline](https://github.com/AdesemoyeRaphael/alpha-vantage-pipeline) | Stock data pipeline from the Alpha Vantage API into Snowflake, modelled with dbt | Python · Snowflake · dbt |
+| [aws-marketplace-deal-monitor](https://github.com/AdesemoyeRaphael/aws-marketplace-deal-monitor) | Serverless monitor that detects new marketplace deals, dedupes them in DynamoDB and sends WhatsApp alerts | Python · AWS Lambda · DynamoDB · Twilio |
+| [reputepost_marketplace_scraper](https://github.com/AdesemoyeRaphael/reputepost_marketplace_scraper) | Logs into a Cloudflare Turnstile-protected marketplace and scrapes paginated domain listings to CSV | Python · Scrapy · BeautifulSoup · 2Captcha |
+| [alpha-vantage-pipeline](https://github.com/AdesemoyeRaphael/alpha-vantage-pipeline) | Daily, idempotent stock data pipeline: Alpha Vantage API → S3 → pandas → Snowflake. It runs data quality checks and MERGE upserts | Python · Airflow · S3 · Snowflake |
 
 ## Let's work together
 
